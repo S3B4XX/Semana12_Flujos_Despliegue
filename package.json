@@ -1,0 +1,23 @@
+{
+  "name": "bikestore-async",
+  "version": "1.0.0",
+  "description": "BikeStore Async v1.0 - arquitectura asíncrona con broker, reintentos y DLQ.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/demo.js",
+    "test": "node test/bikestore.test.js"
+  },
+  "keywords": [
+    "async",
+    "broker",
+    "soa",
+    "microservices",
+    "bikestore"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
